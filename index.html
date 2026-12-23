@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Школа — Зубова-Полянская ООШ</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .spacer { height: 12px; }
+    @media (max-width: 900px){
+      .grid.cols2{ grid-template-columns: 1fr !important; }
+      .topbar{ flex-wrap: wrap; }
+      .nav{ width: 100%; justify-content: space-between; flex-wrap: wrap; }
+    }
+    @media (max-width: 480px){
+      .hero h1{ font-size: 1.4rem; }
+      .nav a{ padding: 8px 10px; }
+      .card{ padding: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>"Зубова-Полянская ООШ"</div>
+      </div>
+      <nav class="nav" id="mainNav">
+        <a href="#home" class="active" data-link>Главная</a>
+        <a href="#news" data-link>Новости</a>
+        <a href="#schedule" data-link>Расписание</a>
+        <a href="#students" data-link>Ученики</a>
+      </nav>
+    </header>
+    <section id="home" class="hero" style="scroll-margin-top:90px;">
+      <h1>Добро пожаловать в школьную жизнь</h1>
+      <p>Новости школы, расписание уроков и полезная информация для учеников и родителей.</p>
+    </section>
+    <section id="news" class="card" style="margin-top:18px; scroll-margin-top:90px;">
+      <h2 class="card-title">Новости</h2>
+      <div class="spacer"></div>
+      <div id="newsList" class="grid">
+        <article class="card" style="box-shadow:none; background:transparent;">
+          <div class="meta">
+            <span class="dot">•</span><span class="muted">01.09.2026</span>
+            <span class="dot">•</span><span class="tags">Начало учебного года</span>
+          </div>
+          <h3 class="card-title">День знаний</h3>
+          <p class="card-text">Торжественная линейка и первые уроки после звонка.</p>
+        </article>
+        <article class="card" style="box-shadow:none; background:transparent;">
+          <div class="meta">
+            <span class="dot">•</span><span class="muted">12.09.2026</span>
+            <span class="dot">•</span><span class="tags">Творчество</span>
+          </div>
+          <h3 class="card-title">«Живая классика»</h3>
+          <p class="card-text">Школьный этап конкурса: чтение, выступления, отбор участников.</p>
+        </article>
+        <article class="card" style="box-shadow:none; background:transparent;">
+          <div class="meta">
+            <span class="dot">•</span><span class="muted">26.09.2026</span>
+            <span class="dot">•</span><span class="tags">Безопасность</span>
+          </div>
+          <h3 class="card-title">ПДД</h3>
+          <p class="card-text">Профилактическая беседа о безопасном поведении на дороге.</p>
+        </article>
+      </div>
+    </section>
+    <section id="schedule" class="card" style="margin-top:18px; scroll-margin-top:90px;">
+      <h2 class="card-title">Расписание уроков и звонков</h2>
+      <p class="muted" style="margin-top:6px;">Данные — пример. Поставьте свои предметы/классы/учителей.</p>
+      <div class="spacer"></div>
+      <div class="table" style="margin-top:0;">
+        <div style="margin: 16px 0 8px; font-weight:700;">Понедельник</div>
+        <div class="row">
+          <div class="cell strong">1</div><div class="cell">08:30</div><div class="cell">Литературное чтение</div><div class="cell muted">Иванова А.А.</div>
+        </div>
+        <div class="row">
+          <div class="cell strong">2</div><div class="cell">09:15</div><div class="cell">Математика</div><div class="cell muted">Петров В.В.</div>
+        </div>
+        <div class="row">
+          <div class="cell strong">3</div><div class="cell">10:05</div><div class="cell">Русский язык</div><div class="cell muted">Сидорова Е.Н.</div>
+        </div>
+        <div style="margin: 22px 0 8px; font-weight:700;">Вторник</div>
+        <div class="row">
+          <div class="cell strong">1</div><div class="cell">08:30</div><div class="cell">Русский язык</div><div class="cell muted">Сидорова Е.Н.</div>
+        </div>
+        <div class="row">
+          <div class="cell strong">2</div><div class="cell">09:15</div><div class="cell">Математика</div><div class="cell muted">Петров В.В.</div>
+        </div>
+        <div class="row">
+          <div class="cell strong">3</div><div class="cell">10:05</div><div class="cell">Иностранный язык</div><div class="cell muted">Борисова Л.К.</div>
+        </div>
+        <div style="margin: 22px 0 8px; font-weight:700;">Среда</div>
+        <div class="row">
+          <div class="cell strong">1</div><div class="cell">08:30</div><div class="cell">Математика</div><div class="cell muted">Петров В.В.</div>
+        </div>
+        <div class="row">
+          <div class="cell strong">2</div><div class="cell">09:15</div><div class="cell">Окружающий мир</div><div class="cell muted">Кузнецова М.С.</div>
+        </div>
+        <div class="row">
+          <div class="cell strong">3</div><div class="cell">10:05</div><div class="cell">Русский язык</div><div class="cell muted">Сидорова Е.Н.</div>
+        </div>
+      </div>
+      <p class="muted" style="margin-top:10px;">
+        Хотите, чтобы расписание было на все дни (четверг/пятница/полностью уроки)? Вступайте в нашу группу в MAX и поставьте лайк! Помогите в нешем продвижении!
+      </p>
+    </section>
+    <section id="students" class="card" style="margin-top:18px; scroll-margin-top:90px;">
+      <h2 class="card-title">Ученики и родители</h2>
+      <div class="grid cols2" style="margin-top:12px;">
+        <section class="card" style="box-shadow:none; background:transparent;">
+          <h3 class="card-title">Для учеников</h3>
+          <ul class="list">
+            <li>Правила поведения и распорядок.</li>
+            <li>Безопасность: памятки.</li>
+            <li>Полезные школьные ссылки.</li>
+          </ul>
+        </section>
+        <section class="card" style="box-shadow:none; background:transparent;">
+          <h3 class="card-title">Для родителей</h3>
+          <ul class="list">
+            <li>Документы и организационные объявления.</li>
+            <li>Обратная связь (контакты).</li>
+            <li>Питание: правила и информация.</li>
+          </ul>
+        </section>
+      </div>
+      <div class="spacer"></div>
+      <div class="table" aria-label="Контакты">
+        <div class="row">
+          <div class="cell strong">Телефон</div>
+          <div class="cell muted" style="text-align:right;">
+            <a href="tel:+70000000000" class="muted">+7 (___) ___-__-__</a>
+          </div>
+        </div>
+        <div class="row">
+          <div class="cell strong">E-mail</div>
+          <div class="cell muted" style="text-align:right;">
+            <a href="mailto:school@example.com" class="muted">school@example.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="footer" style="margin-top:18px;">
+      © <span id="year"></span> "Зубова-Полянская ООШ". Все права защищены.
+    </div>
+  </div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const links = Array.from(document.querySelectorAll('[data-link]'));
+    const sections = links
+      .map(a => document.querySelector(a.getAttribute('href')))
+      .filter(Boolean);
+    const setActive = (hash) => {
+      links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === hash));
+    };
+    links.forEach(a => a.addEventListener('click', () => setActive(a.getAttribute('href'))));
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) setActive('#' + entry.target.id);
+      });
+    }, { threshold: 0.35 });
+    sections.forEach(sec => observer.observe(sec));
+  </script>
+</body>
+</html>
